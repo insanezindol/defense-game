@@ -43,4 +43,4 @@ Kenney Mini Characters의 CC0 모델·텍스처·라이선스를 `public/models`
 
 ## 배포
 
-Vercel Framework **Vite**, Build **npm run build**, Output **dist**. 저장소의 `vercel.json`에 설정되어 있습니다. 별도 입장 코드 없이 배포 주소로 플레이할 수 있습니다.
+로컬에서 `npm run build`를 실행하면 `dist/`에 정적 파일이 생성됩니다. 공유 시 별도 입장 코드가 없다는 점에 유의하세요.

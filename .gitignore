@@ -1,11 +1,9 @@
 node_modules/
 dist/
-.vercel/
 .env*
 !.env.example
 test-results/
 .playwright-mcp/
 *.log
 
-.vercel
 .env*
